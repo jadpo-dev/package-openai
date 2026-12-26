@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.0
+
+- changed package `OpenAi.v2`
+- personal data sent by operation `chat_completions.create`: ChatCompletionMessage.content to the address its connection gives
+- personal data sent by operation `embeddings.create`: EmbeddingRequest.input to the address its connection gives
+
+Jadpo 0.7 asks a provider package to say, for every field it sends, whether
+the field can hold personal data. Message content and the text to embed are
+now labelled as personal data, since they hold whatever an app puts in them,
+so an app's personal-data report lists them as sent to OpenAI. The other
+fields sent are labelled as never holding any. What is sent hasn't changed.
+The labels need Jadpo 0.7.
+
 ## 2.0.0
 
 - first release
